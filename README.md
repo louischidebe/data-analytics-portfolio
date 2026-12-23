@@ -16,6 +16,28 @@ I've worked with SQL, Excel, Power BI, Tableau, and Python, and I also have expe
 
 ## Projects
 
+### Student Learning Analytics (MySQL & Power BI)
+
+[View Repository](https://github.com/louischidebe/oulad-student-learning-analytics)
+
+An end-to-end learning analytics project using the Open University Learning Analytics Dataset (OULAD), examining student outcomes, early engagement, assessment performance, and potential areas for additional student support.
+
+**Highlights**
+
+- Loaded and analysed seven related tables in MySQL, covering 32,593 course registrations across 22 course presentations.
+- Aggregated over 10.6 million virtual learning environment (VLE) activity records and used CTEs, multi-table joins, conditional aggregation, and segmentation to investigate student outcomes.
+- Built a four-page interactive Power BI dashboard covering student outcomes, engagement, assessments, and student support patterns.
+
+**Key Findings**
+
+- Overall withdrawal rate was 31.2%, varying from 6.9% to 46.4% across course presentations.
+- Among students still registered after the first four weeks, withdrawal rates were 24.3% for those with no platform clicks and 12.9% for those with 500 or more clicks.
+- Assessment submission rates ranged from 43.4% among students who failed to 96.9% among those who achieved a distinction.
+
+**Tools:** MySQL, DBeaver, Power BI
+
+---
+
 ### Retail Sales Analysis Dashboard (Excel)
 **[View Repository](https://github.com/louischidebe/VistaRetail-Myanmar-Sales-Analysis)**
 
@@ -27,24 +49,6 @@ An interactive two-part Excel dashboard built to analyze Q1 2019 sales data for 
 - Used Pivot Tables, slicers, sparklines, conditional formatting, and dynamic formulas to make the reports interactive.
 
 **Tools:** Excel (Pivot Tables, Advanced Formulas, Conditional Formatting)
-
----
-
-### Global Layoffs Analysis (MySQL)
-**[View Repository](https://github.com/louischidebe/global-layoffs-analysis-sql)**
-
-An end-to-end SQL project exploring global tech layoffs between 2020 and 2026.
-
-**Highlights**
-- Cleaned the dataset by removing duplicates, handling missing values, standardizing company names and locations, and formatting dates.
-- Used CTEs, window functions, and aggregate queries to identify trends across industries, countries, and companies.
-
-**Key Findings**
-- The United States recorded the highest number of layoffs.
-- 2023 had the highest annual layoff total.
-- Seed-stage companies experienced the highest rate of complete shutdowns.
-
-**Tools:** MySQL
 
 ---
 
@@ -64,20 +68,6 @@ An interactive Power BI dashboard built from 19 months of emergency room data co
 - Patient traffic was consistently highest between midnight and 2 a.m.
 
 **Tools:** Power BI, Power Query, DAX
-
----
-
-### Sales Performance Analysis (Tableau & Excel)
-**[View LinkedIn Overview](https://www.linkedin.com/posts/chukwuemeka-chidebe-85aaa1235_businessintelligence-dataanalytics-sql-ugcPost-7461896067119308800-x3Yy/?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADq3PYYBwra28MF8Zmio77g-9Qibmjn3B4c)**
-
-A business intelligence project completed as part of the IBM Business Intelligence Analyst Capstone.
-
-**Highlights**
-- Built an interactive Tableau dashboard using calculated fields, filters, and related datasets.
-- Performed linear regression analysis in Excel to evaluate the relationship between time and sales performance.
-- Presented insights through an interactive dashboard and supporting statistical analysis.
-
-**Tools:** Tableau, Excel
 
 ---
 
@@ -103,6 +93,38 @@ A machine learning project using historical bank marketing data to predict wheth
 - Subscription patterns varied across age groups, contact methods, and campaign months.
 
 **Tools:** Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, XGBoost
+
+---
+
+### Sales Performance Analysis (Tableau & Excel)
+**[View LinkedIn Overview](https://www.linkedin.com/posts/chukwuemeka-chidebe-85aaa1235_businessintelligence-dataanalytics-sql-ugcPost-7461896067119308800-x3Yy/?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADq3PYYBwra28MF8Zmio77g-9Qibmjn3B4c)**
+
+A business intelligence project completed as part of the IBM Business Intelligence Analyst Capstone.
+
+**Highlights**
+- Built an interactive Tableau dashboard using calculated fields, filters, and related datasets.
+- Performed linear regression analysis in Excel to evaluate the relationship between time and sales performance.
+- Presented insights through an interactive dashboard and supporting statistical analysis.
+
+**Tools:** Tableau, Excel
+
+---
+
+### Global Layoffs Analysis (MySQL)
+**[View Repository](https://github.com/louischidebe/global-layoffs-analysis-sql)**
+
+An end-to-end SQL project exploring global tech layoffs between 2020 and 2026.
+
+**Highlights**
+- Cleaned the dataset by removing duplicates, handling missing values, standardizing company names and locations, and formatting dates.
+- Used CTEs, window functions, and aggregate queries to identify trends across industries, countries, and companies.
+
+**Key Findings**
+- The United States recorded the highest number of layoffs.
+- 2023 had the highest annual layoff total.
+- Seed-stage companies experienced the highest rate of complete shutdowns.
+
+**Tools:** MySQL
 
 ---
 
